@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Breast Cancer Classification with k-Nearest Neighbours and Principal Component Analysis"
+abstract: "k-nearest neighbours classifies breast tumours as malignant or benign on the Wisconsin Diagnostic Breast Cancer data, with and without PCA."
+type: software
+authors:
+  - family-names: Bhandari
+    given-names: Aavash
+    affiliation: "Seoul Christian University"
+repository-code: "https://github.com/aavashbhandari778-tech/breast-cancer-pca-knn"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - machine-learning
+  - classification
+  - pca
+  - scikit-learn
